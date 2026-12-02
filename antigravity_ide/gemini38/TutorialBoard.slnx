@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TutorialBoard.Api/TutorialBoard.Api.csproj" />
+    <Project Path="src/TutorialBoard.Shared/TutorialBoard.Shared.csproj" />
+    <Project Path="src/TutorialBoard.WinForms/TutorialBoard.WinForms.csproj" />
+  </Folder>
+</Solution>
